@@ -54,3 +54,9 @@ docker-compose.override.yml
 nul
 *.tmp
 *.temp
+
+# Large media files (exceed GitHub 100MB limit)
+*.mp4
+*.avi
+*.mov
+*.mkv
