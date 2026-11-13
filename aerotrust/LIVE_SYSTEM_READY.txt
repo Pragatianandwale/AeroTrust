@@ -1,0 +1,129 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║          ✅ AEROTRUST - FULLY WORKING PROTOTYPE!            ║
+║                                                              ║
+║              🔥 LIVE BACKEND + DYNAMIC DATA 🔥              ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+                    OPEN THIS URL NOW:
+
+              ┌────────────────────────────┐
+              │                            │
+              │  http://localhost:3000     │
+              │                            │
+              └────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════
+                    ✅ WHAT'S WORKING
+═══════════════════════════════════════════════════════════════
+
+✅ Live Backend API (http://localhost:8000)
+✅ Real MongoDB Database (5 flights, 3 users)
+✅ Dynamic Claim Generation (AI-powered)
+✅ Real-time Updates (auto-refresh every 10s)
+✅ Payment Authorization (UPI QR codes)
+✅ Blockchain-like Ledger (SHA-256 hashes)
+✅ Evidence Feed (YOLO + Whisper logs)
+✅ Multiple PNRs (5 different flights)
+
+═══════════════════════════════════════════════════════════════
+                    🎮 TRY THIS NOW
+═══════════════════════════════════════════════════════════════
+
+PASSENGER FLOW:
+1. Go to http://localhost:3000/passenger
+2. Enter PNR: PNR789
+3. Click "Search"
+4. Click "🚀 One-Click Claim"
+5. Watch AI verification happen!
+6. See ₹10,000 payout!
+
+ADMIN FLOW:
+1. Go to http://localhost:3000/admin
+2. Click "Claims" tab → See all claims
+3. Click "Authorize Payment" on any pending claim
+4. Click "Live Evidence Feed" → See AI logs
+5. Data auto-refreshes every 10 seconds!
+
+═══════════════════════════════════════════════════════════════
+                    📊 AVAILABLE PNRs
+═══════════════════════════════════════════════════════════════
+
+PNR123 - Flight AI202 (70 min delay)
+PNR789 - Flight 6E301 (75 min delay) ← Try this!
+PNR202 - Flight SG502 (75 min delay)
+PNR404 - Flight UK707 (80 min delay)
+PNR606 - Flight AI505 (5 min delay - on time)
+
+═══════════════════════════════════════════════════════════════
+                    🔥 KEY FEATURES
+═══════════════════════════════════════════════════════════════
+
+🤖 AI-Powered Fault Detection
+   - YOLO ground activity analysis
+   - Whisper crew communication
+   - Weather API integration
+   - Oracle Engine logic
+
+💰 Instant Compensation
+   - One-click claim generation
+   - Automatic payout calculation
+   - UPI QR code generation
+
+🔒 Blockchain-like Immutability
+   - SHA-256 hashing
+   - Evidence ledger
+   - Transaction records
+
+📊 Real-time Monitoring
+   - Live evidence feed
+   - Auto-refresh dashboard
+   - Dynamic data updates
+
+═══════════════════════════════════════════════════════════════
+                    💡 PAYOUT LOGIC
+═══════════════════════════════════════════════════════════════
+
+Crew Late:          ₹10,000
+Logistics Failure:  ₹8,000
+Fuel Delay:         ₹7,500
+Gate Block:         ₹5,500
+Weather:            ₹0 (no payout)
+
+═══════════════════════════════════════════════════════════════
+                    🎯 COMPLETE DEMO FLOW
+═══════════════════════════════════════════════════════════════
+
+1. Passenger enters PNR789
+2. System shows Flight 6E301 (75 min delay)
+3. Passenger clicks "One-Click Claim"
+4. Backend runs AI analysis:
+   ✓ YOLO detects ground crew delay
+   ✓ Whisper analyzes crew communication
+   ✓ Weather check shows "Clear"
+   ✓ Oracle determines "Crew Late"
+   ✓ Calculates ₹10,000 payout
+5. Claim created with unique ID
+6. Admin sees claim in dashboard
+7. Admin clicks "Authorize Payment"
+8. UPI QR code generated
+9. Passenger receives payment!
+
+═══════════════════════════════════════════════════════════════
+                    📍 ALL URLS
+═══════════════════════════════════════════════════════════════
+
+Home:       http://localhost:3000
+Passenger:  http://localhost:3000/passenger
+Admin:      http://localhost:3000/admin
+Ledger:     http://localhost:3000/ledger
+API Docs:   http://localhost:8000/docs
+
+═══════════════════════════════════════════════════════════════
+
+🚀 EVERYTHING IS LIVE! NO STATIC DATA! PURE FUNCTIONALITY! 🚀
+
+Just open http://localhost:3000 and start exploring!

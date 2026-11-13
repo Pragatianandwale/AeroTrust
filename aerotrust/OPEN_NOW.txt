@@ -1,0 +1,67 @@
+╔══════════════════════════════════════════════════════════════╗
+║          🚀 AEROTRUST - DIRECT ACCESS READY!                 ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ Authentication DISABLED - No login required!
+✅ All dashboards accessible directly
+✅ Full demo mode enabled
+
+╔══════════════════════════════════════════════════════════════╗
+║                    📍 OPEN THESE URLS                        ║
+╚══════════════════════════════════════════════════════════════╝
+
+🏠 HOME PAGE (Choose Role)
+   http://localhost:3000
+
+👤 PASSENGER DASHBOARD
+   http://localhost:3000/passenger
+
+👨‍💼 ADMIN DASHBOARD
+   http://localhost:3000/admin
+
+📊 LEDGER VIEW
+   http://localhost:3000/ledger
+
+╔══════════════════════════════════════════════════════════════╗
+║                    🎮 QUICK DEMO                             ║
+╚══════════════════════════════════════════════════════════════╝
+
+OPTION 1: Start from Home
+1. Open: http://localhost:3000
+2. Click "Enter as Passenger" or "Enter as Admin"
+3. Explore the dashboard!
+
+OPTION 2: Direct Access
+1. Passenger: http://localhost:3000/passenger
+2. Admin: http://localhost:3000/admin
+
+╔══════════════════════════════════════════════════════════════╗
+║              👤 PASSENGER DASHBOARD FEATURES                 ║
+╚══════════════════════════════════════════════════════════════╝
+
+✓ View flight AI202 (delayed flight)
+✓ Click "🚀 One-Click Claim" button
+✓ Watch AI verification timeline
+✓ See payout: ₹10,000
+✓ Get UPI QR code for payment
+
+╔══════════════════════════════════════════════════════════════╗
+║              👨‍💼 ADMIN DASHBOARD FEATURES                    ║
+╚══════════════════════════════════════════════════════════════╝
+
+✓ View all claims (Claims tab)
+✓ See live AI evidence (Evidence Feed tab)
+✓ YOLO ground activity logs
+✓ Whisper crew communication analysis
+✓ Authorize payments
+✓ View blockchain-like ledger
+
+╔══════════════════════════════════════════════════════════════╗
+║                    ⚡ READY TO GO!                           ║
+╚══════════════════════════════════════════════════════════════╝
+
+Just open your browser and go to:
+
+http://localhost:3000
+
+No login. No password. Just pure demo! 🎉

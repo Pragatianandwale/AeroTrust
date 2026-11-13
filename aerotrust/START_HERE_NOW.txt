@@ -1,0 +1,47 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║              ✅ AUTHENTICATION DISABLED!                     ║
+║                                                              ║
+║              🚀 OPEN YOUR BROWSER NOW!                       ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+                    JUST OPEN THIS URL:
+
+              ┌────────────────────────────┐
+              │                            │
+              │  http://localhost:3000     │
+              │                            │
+              └────────────────────────────┘
+
+
+You'll see a beautiful home page with 2 big buttons:
+
+    ┌─────────────────┐      ┌─────────────────┐
+    │                 │      │                 │
+    │   👤 Passenger  │      │  👨‍💼 Admin     │
+    │                 │      │                 │
+    │   [Enter]       │      │   [Enter]       │
+    │                 │      │                 │
+    └─────────────────┘      └─────────────────┘
+
+
+Click either button to enter the platform!
+
+NO LOGIN REQUIRED! 🎉
+
+
+═══════════════════════════════════════════════════════════════
+
+ALTERNATIVE - Direct Access:
+
+Passenger Dashboard: http://localhost:3000/passenger
+Admin Dashboard:     http://localhost:3000/admin
+
+═══════════════════════════════════════════════════════════════
+
+The frontend has already reloaded with the changes.
+Just refresh your browser or open the URL!
+
+READY TO GO! 🚀

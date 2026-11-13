@@ -1,0 +1,6 @@
+# Minimal requirements - works with Python 3.14
+fastapi
+uvicorn
+pymongo
+requests
+python-dotenv

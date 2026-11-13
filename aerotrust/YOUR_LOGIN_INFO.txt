@@ -1,0 +1,39 @@
+========================================
+  YOUR AEROTRUST LOGIN CREDENTIALS
+========================================
+
+✅ TESTED AND WORKING!
+
+Login at: http://localhost:3000
+
+Step 1: Click "Login" (not Register)
+Step 2: Select "Admin"
+Step 3: Enter EXACTLY:
+
+  Employee ID: 209
+  Organization: IndioGo
+  Password: Pragati@05
+
+Step 4: Click "Login"
+
+========================================
+
+⚠️ IMPORTANT:
+- Type "IndioGo" exactly (not "IndiGo")
+- Make sure you're on "Login" tab (not "Register")
+- Make sure "Admin" is selected (not "Passenger")
+
+========================================
+
+ALTERNATIVE - Demo Accounts:
+
+Passenger:
+  PNR: PNR123
+  Phone: 9876543210
+
+Admin:
+  Employee ID: EMP778
+  Organization: IndiGo
+  Password: admin123
+
+========================================
